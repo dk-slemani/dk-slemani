@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Informatic-org"><img src="https://img.shields.io/badge/works%20at-Informatic.org-818cf8?style=flat-square&logo=github&logoColor=white" alt="Works at Informatic.org" /></a>
   <img src="https://komarev.com/ghpvc/?username=dk-slemani&style=flat-square&color=818cf8&label=profile+views" alt="Profile views" />
 </p>
 
@@ -19,6 +20,7 @@
 ```csharp
 var daniel = new Developer
 {
+    Company  = "Informatic.org",
     Focus    = ["Backend APIs", "Microservices", "MCP servers", "Admin dashboards"],
     Stack    = ["C#", ".NET", "ASP.NET Core", "SQL", "HTML/CSS/JS"],
     Building = "AI-ready backends: OAuth, Streamable HTTP, clean APIs",
@@ -26,7 +28,9 @@ var daniel = new Developer
 };
 ```
 
-### 🛠️ What I work on
+### 🛠️ What I build at [Informatic.org](https://github.com/Informatic-org)
+
+All of my current work happens in private repos at Informatic.org:
 
 - ⚡ **EV charging**: OCPP backends for charge-point management
 - 🤖 **AI integration**: MCP servers (OAuth + Streamable HTTP) that expose business APIs to LLMs
