@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://84207.github.io"><img src="https://img.shields.io/badge/website-84207.github.io-818cf8?style=flat-square" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/daniel-kaufmann-5a90b5322"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20Kaufmann-818cf8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Informatic-org"><img src="https://img.shields.io/badge/works%20at-Informatic.org-818cf8?style=flat-square&logo=github&logoColor=white" alt="Works at Informatic.org" /></a>
   <img src="https://komarev.com/ghpvc/?username=dk-slemani&style=flat-square&color=818cf8&label=profile+views" alt="Profile views" />
