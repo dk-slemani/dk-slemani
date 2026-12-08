@@ -40,17 +40,14 @@ All of my current work happens in private repos at Informatic.org, where I'm bui
 - 🔐 **Identity**: authentication servers and login microservices
 - 📊 **Business systems**: CRM APIs, point-of-sale views, management dashboards
 
-### ⚙️ Ops & DevOps at Informatic.org
+### ⚙️ Beyond the code
 
-Besides writing the apps, I run the infrastructure they ship on: one test server and two production servers hosting around ten .NET services.
+Apart from building apps, I also keep them running:
 
-- 🚢 **GitOps rollout**: evaluated Kubernetes + Argo CD against Docker Compose + Komodo and chose Komodo for our small fleet. I then moved hand-started `docker run` containers into versioned Compose stacks that deploy automatically from Git.
-- 🔁 **CI/CD pipelines**: GitHub Actions on self-hosted runners: `dotnet format` lint → tests → Docker build → push to our private registry → deploy via the Komodo API → health check. `develop` deploys to test, `main` to production.
-- 🔐 **Secrets & identity hardening**: moved secrets out of config files and Git into server-side env files. I rotated the OIDC client secrets of all apps to unique per-client values without downtime, and persisted ASP.NET data-protection keys so signing keys survive redeploys.
-- 🗄️ **Database operations**: replaced the shared `sa` login with least-privilege SQL Server logins per app, introduced Liquibase migrations, and tuned indexes against a 1M-product load-test dataset.
-- 🌐 **Production deployments**: shipped an MCP server to production behind Cloudflare and nginx, deployed through the same Komodo pipeline.
-- 🤖 **AI-assisted workflow**: rolled out the Claude Code GitHub Action across all org repos, so every new issue gets a ready-to-review pull request.
-- 🧹 **Server housekeeping**: cut test-server disk usage from 84% to 47% with a clear image-retention and rollback policy, and self-host the team's docs (BookStack, Docmost).
+- 🚀 Set up automatic testing and deployment, so new code goes live on its own
+- 🖥️ Look after our test and production servers
+- 🔐 Keep passwords and access safe
+- 🗄️ Manage and speed up our databases
 
 ### 🧭 Before that
 
