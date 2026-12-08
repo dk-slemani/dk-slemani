@@ -64,7 +64,7 @@ Apart from building apps, I also keep them running:
 ### 🧰 Tech stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,js,ts,py,ruby,bash,react,rails,postgres,mongodb,docker,githubactions,nginx,cloudflare,ubuntu,git,neovim,linux&theme=dark&perline=10" alt="Tech stack" />
 </p>
 
 ### 📈 GitHub activity
